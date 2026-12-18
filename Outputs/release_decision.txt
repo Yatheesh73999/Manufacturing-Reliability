@@ -1,0 +1,12 @@
+DECISION: DEFER
+
+Measured results (held-out equipment, trusted labels):
+- Stop risk ROC-AUC 0.676, PR-AUC 0.338 (stop rate is 0.212).
+- Downtime MAE 1.339 hours (baseline 1.474).
+- Model queue caught 18.8% of stops, random caught 9.8%, vibration rule caught 18.3%.
+- Scoring takes about 2 ms per 1000 rows on CPU.
+
+Criteria not met: Cost at least 5% lower than the simple vibration rule; Stop rate in queue at least 2x the overall rate (lift).
+
+Readiness: the prototype can be shown to the planner as a review aid in a trial, where the planner keeps the final say.
+It is not ready to drive inspection decisions on its own.

@@ -1,0 +1,6 @@
+evidence,ROC-AUC,PR-AUC,seconds
+numeric only,0.6704,0.3337,6.3
+numeric + history,0.6752,0.3378,6.7
+numeric + image,0.6718,0.3344,6.3
+numeric + text,0.6703,0.3336,5.4
+all evidence,0.6757,0.3379,7.5

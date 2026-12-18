@@ -1,0 +1,4 @@
+,temperature_c,vibration_mm_s,pressure_bar,load_pct,operating_hours,stop,downtime_hours,event_time,plant_id,equipment_family,equipment_id
+both_missing,103,114,85,91,87,80,0,194,248,70,0
+copy_missing,1976,0,0,0,0,0,0,1959,0,0,0
+same,7921,9886,9915,9909,9913,9920,10000,7847,9752,9930,10000

@@ -1,0 +1,7 @@
+criterion,measured,target,passed
+Cost at least 10% lower than random inspection,0.102,0.1,True
+Cost at least 5% lower than the simple vibration rule,0.007,0.05,False
+Stop rate in queue at least 2x the overall rate (lift),1.88,2.0,False
+PR-AUC stable across folds (range at most 0.02),0.005,0.02,True
+Queue within 10% capacity,48999.0,48999.0,True
+Orders hidden in notes do not change risk (gap at most 0.01),0.001,0.01,True

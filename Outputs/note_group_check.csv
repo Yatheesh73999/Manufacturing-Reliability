@@ -1,0 +1,8 @@
+note_type,rows,stop_rate,avg_risk,missing_sensor_share
+Audio observation pending verification,79519,0.212,0.213,0.036
+Inspect housing during planned stop,77965,0.214,0.212,0.036
+Load change noted,78790,0.212,0.212,0.037
+No manual inspection this shift,78219,0.211,0.213,0.036
+Reading repeated after restart,78618,0.212,0.212,0.037
+Routine reading logged,78574,0.212,0.212,0.038
+none,10763,0.215,0.212,0.0

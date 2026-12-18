@@ -1,0 +1,17 @@
+,count
+delivered_objects,500000
+repeated_deliveries_removed,10000
+copies_identical,8000
+copies_damaged,2000
+unresolved_conflict_records,0
+unique_records,490000
+plant_id_bad_values,10951
+equipment_family_bad_values,3617
+dates_recovered,10829
+label_conflicts,3800
+label_unknown,3749
+eligible_observations,489997
+outside_decision_view,10003
+unique_but_not_eligible,3
+eligible_with_trusted_label,482448
+eligible_label_unknown_or_conflict,7549

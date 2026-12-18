@@ -1,0 +1,5 @@
+policy,total_cost,stops_caught,share_of_stops_caught,capacity_rows
+no inspection,10234500,0,0.0,48244
+random,9469239,10045,0.098,48244
+highest vibration,8560359,18701,0.183,48244
+model risk,8499459,19281,0.188,48244
